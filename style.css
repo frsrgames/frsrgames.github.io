@@ -157,33 +157,6 @@ body{
   margin-bottom:12px;
 }
 
-.page-bottom{
-  margin-top:auto;
-}
-
-.footer{
-  display:flex;
-  justify-content:space-between;
-  font-size:12px;
-  color:var(--muted);
-  margin-top:18px;
-}
-
-/* keep footer and bottom rule above the fixed site-strip */
-.page-bottom{
-  position:relative;
-  width:100%;
-  z-index:2;
-  background:var(--paper);
-  padding:0;
-}
-.footer{
-  position:relative;
-  z-index:3;
-  background:var(--paper);
-  padding:12px 0;
-}
-
 /* ================================ */
 /* Auto-scrolling logo carousel */
 /* ================================ */
@@ -197,12 +170,14 @@ body{
   bottom:18px;
   width:min(1200px,calc(100% - 48px));
   z-index:20;
+  background:var(--paper);
 }
 
 .site-strip__viewport{
   overflow:hidden;
   border-top:1px solid rgba(0,0,0,0.03);
   padding-top:12px;
+  background:var(--paper);
 }
 
 .site-strip__track{
