@@ -266,7 +266,7 @@ body{
     width:min(1200px,calc(100% - 24px));
     margin:16px auto;
     min-height:calc(100vh - 32px);
-    padding-bottom:calc(var(--site-strip-height) + 24px);
+    padding-bottom:18px;
     height:auto;
     max-height:none;
     overflow:visible;
@@ -309,7 +309,11 @@ body{
   }
 
   .site-strip{
-    width:calc(100% - 24px);
-    bottom:12px;
+    position:static;
+    transform:none;
+    left:auto;
+    bottom:auto;
+    width:100%;
+    margin-top:24px;
   }
 }
