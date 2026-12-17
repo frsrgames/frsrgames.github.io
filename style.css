@@ -157,6 +157,28 @@ body{
   margin-bottom:12px;
 }
 
+.bio-layout{
+  display:grid;
+  grid-template-columns:minmax(0, 1fr) minmax(180px, 220px);
+  gap:24px;
+  align-items:start;
+  margin-bottom:12px;
+}
+
+.portrait{
+  margin:0;
+}
+
+.portrait img{
+  display:block;
+  width:100%;
+  height:auto;
+}
+
+.bio-copy p:first-child{
+  margin-top:0;
+}
+
 /* ================================ */
 /* Auto-scrolling logo carousel */
 /* ================================ */
@@ -272,6 +294,14 @@ body{
   .main-grid aside,
   .main-grid main{
     padding:0;
+  }
+
+  .bio-layout{
+    grid-template-columns:1fr;
+  }
+
+  .portrait{
+    max-width:260px;
   }
 
   .nav a{
